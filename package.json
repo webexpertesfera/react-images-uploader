@@ -95,7 +95,7 @@
     "gulp": "^3.9.1",
     "gulp-postcss": "^6.2.0",
     "gulp-stylus": "^2.3.1",
-    "html-webpack-plugin": "^2.24.1",
+    "html-webpack-plugin": "^5.6.8",
     "postcss-easy-import": "^1.0.1",
     "postcss-functions": "^2.1.1",
     "postcss-import": "^8.2.0",
